@@ -21,14 +21,14 @@ taking inspiration from trading there is also a EMA (exponential moving average)
 -> defined new states by using enumerations.
 -> defined the current states of needed variables 
 
--> checks if state is wrecked. if it is then return
+-> checks if state is wrecked. if it is true then return
 
--> single press button code with slight debounce
+-> single press button code for push button with slight debounce
 
 ->checks if anchor is dropped and only proceed to sensors if it isnt dropped.
-using one state sensor in if and other sensor in else if we wont be checking the other sensor if either one had gone past the limit. 
+using one state sensor in ( if statement ) and other sensor in (else if statement) we wont be checking the other sensor if either one had gone past the limit. 
 
-->to check the exact middle of the phototransistor level, i used serial print to check min and max and just divide by 2 and put it in condition.
+->to check the exact middle of the phototransistor level, i used serial print to check min and max and just divide by 2 and put it in the condition.
 
 ->defined  functions like updateLCD to change screens and read distance in cm for the ultrasonic distance reader
 
